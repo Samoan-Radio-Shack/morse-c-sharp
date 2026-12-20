@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Morse/Morse.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Morse.Tests/Morse.Tests.csproj" />
+  </Folder>
+</Solution>
